@@ -1,0 +1,13 @@
+server:
+  port: 8090
+
+spring:
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/aggarwalsparsh/Spring-boot-Property-Config.git
+
+          # Optional authentication
+          #          username: your-username
+          #          password: your-token
